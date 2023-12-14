@@ -1,5 +1,3 @@
-# Sui Move Extended Standard Library
-
 Extended standard library for the Sui Move language
 
 ### General
